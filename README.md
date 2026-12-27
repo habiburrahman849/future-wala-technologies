@@ -1,16 +1,43 @@
 # Future Wala Technologies
 
-Agency website for e-commerce, software development, and AI and automation services in Pakistan and internationally. Includes Future Wala PK Academy.
+A digital-agency website built by **Habib ur Rahman** for Future Wala Technologies. The idea is simple: help a shopkeeper or small team understand what can be built for their business, whether that means starting an online store, replacing a manual workflow with software, or automating repetitive work.
 
-## Run locally
+## What is inside
+
+- Three service areas: e-commerce, software development, and AI & automation.
+- A goal selector that pre-fills the project brief with the selected service.
+- A browser-side project brief form with validation and a downloadable text file.
+- A practical three-step project process and a link to the [Future Wala PK Academy](https://www.youtube.com/@FutureWalaPK).
+- Responsive design, keyboard-friendly navigation and animations that respect reduced-motion preferences.
+
+This repository contains the front-end website snapshot, not the later full-stack client portal. The project brief is created on the user's device; it is not sent to a server. There is no live checkout, customer account system, payment collection or CRM integration in this version.
+
+## Tech stack
+
+React 19 · Vite 7 · GSAP / ScrollTrigger · Framer Motion · CSS
+
+## Getting started
 
 Use Node.js 20.19+ or 22.12+.
 
-1. Run `npm ci`.
-2. Run `npm run dev` and open the local URL Vite prints.
+```bash
+git clone https://github.com/habiburrahman849/future-wala-technologies.git
+cd future-wala-technologies
+npm ci
+npm run dev
+```
 
-Use `npm run build` to generate the production site in `dist/`. Run `npm run preview` to serve that build locally.
+Open the local URL printed by Vite. Build the static site with `npm run build` and serve the output locally with `npm run preview`.
 
-GSAP and ScrollTrigger animate the hero and section entrances. Framer Motion handles button and card interactions. Both respect the visitor's reduced-motion preference.
+## Source layout
 
-The project brief form downloads a text file. Connect an agency inbox or CRM to accept online submissions.
+- `main.jsx` — service content, page structure, animations, goal selector and brief form.
+- `styles.css` — site layout, visual design and responsive rules.
+- `assets/shop-to-online.webp` — homepage illustration.
+- `index.html` — HTML entry point.
+
+## Development notes
+
+The next stage is to connect inquiries to a real business inbox and build out the service pages. Useful free tools for online sellers are planned, but those tools are not implemented in this version.
+
+**Developed by Habib ur Rahman** · Future Wala Technologies · [YouTube](https://www.youtube.com/@FutureWalaPK)
