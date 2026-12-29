@@ -12,6 +12,13 @@ A digital-agency website built by **Habib ur Rahman** for Future Wala Technologi
 
 This repository contains the front-end website snapshot, not the later full-stack client portal. The project brief is created on the user's device; it is not sent to a server. There is no live checkout, customer account system, payment collection or CRM integration in this version.
 
+## Available versions
+
+- **Main branch:** the December 2, 2026 front-end landing-page implementation described below.
+- **[December 16 UI prototype](https://github.com/habiburrahman849/future-wala-technologies/tree/ui-preview-2026-12-16/previews/2026-12-16):** a newer source preview with six example services, animated category switching, package comparison and Free Tools coming soon. The prototype builds independently. Example price amounts have been removed from the public copy; pricing displays "Quote required".
+
+The full later Next.js/Windows project has not yet been synchronized to this repository. Neither the main landing page nor the prototype contains the complete production checkout, authentication, account or administration system.
+
 ## Tech stack
 
 React 19 · Vite 7 · GSAP / ScrollTrigger · Framer Motion · CSS
